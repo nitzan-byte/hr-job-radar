@@ -1,6 +1,6 @@
 # Open remote-US HR roles at Israeli-linked companies
 
-_7 matching roles open (list changes only when roles open or close; see the Actions tab for the last run time)_
+_6 matching roles open (list changes only when roles open or close; see the Actions tab for the last run time)_
 
 ★★★ core HRBP/People/L&D · ★★ talent/recruiting/rewards · ★ senior stretch
 
@@ -9,9 +9,7 @@ _7 matching roles open (list changes only when roles open or close; see the Acti
 - ★★★ **Human Resources Manager** — NoTraffic · Remote – US  
   portfolio of Grove Ventures · posted 2026-08-19 · [open posting](https://www.notraffic.com/careers/co/hr/61.F6D/human-resources-manager/all)
 - ★★ **Talent Acquisition Partner** — Claroty · Remote – US  
-  Israeli founders, Tel Aviv R&D · posted 2026-12-09 · [open posting](https://claroty.com/open-positions/F1.677)
-- ★★ **Benefits Analyst, U.S. Retirement Benefits** — General Motors · Remote – US  
-  GM Israel tech center (Herzliya) · posted Posted 3 D · [open posting](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Remote---United-States/Benefits-Analyst--US-Retirement-Benefits_JR-202624336)
+  Israeli founders, Tel Aviv R&D · posted 2026-12-11 · [open posting](https://claroty.com/open-positions/F1.677?t=)
 - ★★ **CX Business Recruiter** — Gusto · Remote – US  
   Israeli co-founder (Tomer London) · posted 2026-12-03 · [open posting](https://job-boards.greenhouse.io/gusto/jobs/8431097)
 - ★★ **Senior Compensation Manager** — monday.com · Remote – US  
