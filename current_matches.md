@@ -9,6 +9,6 @@ _4 matching roles open (list changes only when roles open or close; see the Acti
 - ★★★ **Human Resources Manager** — NoTraffic · Remote – US  
   portfolio of Grove Ventures · posted 2026-08-19 · [open posting](https://www.notraffic.com/careers/co/hr/61.F6D/human-resources-manager/all)
 - ★★ **Talent Acquisition Partner** — Claroty · Remote – US  
-  Israeli founders, Tel Aviv R&D · posted 2026-12-20 · [open posting](https://claroty.com/open-positions/F1.677?t=1796922663409)
+  Israeli founders, Tel Aviv R&D · posted 2026-12-20 · [open posting](https://claroty.com/open-positions/F1.677)
 - ★★ **Talent Acquisition Partner - US** — NoTraffic · Remote – US  
   portfolio of Grove Ventures · posted 2025-12-22 · [open posting](https://www.notraffic.com/careers/co/hr/4A.262/talent-acquisition-partner-us/all)
