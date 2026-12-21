@@ -7,10 +7,10 @@ _5 matching roles open (list changes only when roles open or close; see the Acti
 - ★★★ **Staff People Business Partner, GTM** — EvenUp · Remote – US  
   portfolio of NFX Guild · posted 2026-10-20 · [open posting](https://jobs.ashbyhq.com/evenup/486294e0-85e0-42ca-b932-76beb221de7c)
 - ★★★ **Human Resources Manager** — NoTraffic · Remote – US  
-  portfolio of lool ventures · posted 2026-08-19 · [open posting](https://www.notraffic.com/careers/co/hr/61.F6D/human-resources-manager/all)
+  portfolio of Grove Ventures · posted 2026-08-19 · [open posting](https://www.notraffic.com/careers/co/hr/61.F6D/human-resources-manager/all)
 - ★★ **Talent Acquisition Partner** — Claroty · Remote – US  
-  Israeli founders, Tel Aviv R&D · posted 2026-12-21 · [open posting](https://claroty.com/open-positions/F1.677?t=1796922663409)
+  Israeli founders, Tel Aviv R&D · posted 2026-12-21 · [open posting](https://claroty.com/open-positions/F1.677)
 - ★★ **Talent Acquisition Partner - US** — NoTraffic · Remote – US  
-  portfolio of lool ventures · posted 2025-12-22 · [open posting](https://www.notraffic.com/careers/co/hr/4A.262/talent-acquisition-partner-us/all)
+  portfolio of Grove Ventures · posted 2025-12-22 · [open posting](https://www.notraffic.com/careers/co/hr/4A.262/talent-acquisition-partner-us/all)
 - ★★ **Talent Acquisition Partner** — ScaleOps · Remote – US  
   portfolio of NFX Guild · posted 2026-10-13 · [open posting](https://boards.greenhouse.io/scaleops/jobs/4920240101)
